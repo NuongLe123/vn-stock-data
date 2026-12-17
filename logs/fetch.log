@@ -620,3 +620,16 @@
 2026-12-16 04:53:51,732 [INFO] BID: ✓ 1 dòng
 2026-12-16 04:53:51,732 [INFO] === Xong: 10/10 tickers | 10 dòng mới ===
 2026-12-16 20:05:44,462 [INFO] Data đã up-to-date (latest: 2026-12-15). Không có gì để fetch.
+2026-12-17 16:59:54,677 [INFO] Fetch từ 2026-12-16 → 2026-12-16
+2026-12-17 16:59:54,775 [WARNING] Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2026-12-17 16:59:54,935 [INFO] VCB: ✓ 1 dòng
+2026-12-17 16:59:55,013 [INFO] VIC: ✓ 1 dòng
+2026-12-17 16:59:55,100 [INFO] VHM: ✓ 1 dòng
+2026-12-17 16:59:55,207 [INFO] HPG: ✓ 1 dòng
+2026-12-17 16:59:55,287 [INFO] TCB: ✓ 1 dòng
+2026-12-17 16:59:55,388 [INFO] MBB: ✓ 1 dòng
+2026-12-17 16:59:55,485 [INFO] VNM: ✓ 1 dòng
+2026-12-17 16:59:55,587 [INFO] FPT: ✓ 1 dòng
+2026-12-17 16:59:55,680 [INFO] MSN: ✓ 1 dòng
+2026-12-17 16:59:55,778 [INFO] BID: ✓ 1 dòng
+2026-12-17 16:59:55,778 [INFO] === Xong: 10/10 tickers | 10 dòng mới ===
